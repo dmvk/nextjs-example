@@ -1,4 +1,4 @@
-import * as restate from "@restatedev/restate-sdk";
+import * as restate from "@restatedev/restate-sdk-cloudflare-workers";
 import { COUNTER_OBJECT, COUNTER_STATE_NAME } from "./constants";
 
 export const counter = restate.object({

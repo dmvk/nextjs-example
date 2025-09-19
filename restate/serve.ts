@@ -1,4 +1,4 @@
-import * as restate from "@restatedev/restate-sdk/fetch";
+import * as restate from "@restatedev/restate-sdk-cloudflare-workers/fetch";
 
 export const serveRestate = (endpoint: ReturnType<typeof restate.endpoint>) => {
   const { fetch } = endpoint.handler();

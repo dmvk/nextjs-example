@@ -1,4 +1,4 @@
-import * as restate from "@restatedev/restate-sdk/fetch";
+import * as restate from "@restatedev/restate-sdk-cloudflare-workers/fetch";
 import { counter } from "./services/counter";
 
 // Create the Restate endpoint to accept requests
